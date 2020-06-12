@@ -1,6 +1,6 @@
 **Privacy Policy**
 
-Seunggon Kim built the 실시간 검색어 app as a Free app. This SERVICE is provided by Seunggon Kim at no cost and is intended for use as is.
+Seunggon Kim built the 실시간 검색어 순위 app as a Free app. This SERVICE is provided by Seunggon Kim at no cost and is intended for use as is.
 
 This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
 
