@@ -61,4 +61,4 @@ This policy is effective as of 2022-02-20
 
 **Contact Us**
 
-If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at crosien@naver.com.
+If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at crosien+eso@gmail.com.
