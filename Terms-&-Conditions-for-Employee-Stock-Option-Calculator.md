@@ -32,4 +32,4 @@ These terms and conditions are effective as of 2022-02-20
 
 **Contact Us**
 
-If you have any questions or suggestions about my Terms and Conditions, do not hesitate to contact me at crosien@naver.com.
+If you have any questions or suggestions about my Terms and Conditions, do not hesitate to contact me at crosien+eso@gmail.com.
