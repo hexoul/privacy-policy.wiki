@@ -20,6 +20,12 @@ Link to privacy policy of third party service providers used by the app
 *   [Google Analytics for Firebase](https://firebase.google.com/policies/analytics)
 *   [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
 
+**Advertising and Tracking**
+
+We use third-party advertising companies, such as Google AdMob, to serve ads when you visit our Service. These companies may use information (such as your device's Advertising ID, including Apple's IDFA or Android's AAID) to provide personalized advertisements about goods and services of interest to you.
+
+You can opt-out of personalized advertising and tracking at any time by adjusting your device's privacy settings (e.g., iOS: Settings > Privacy & Security > Tracking; Android: Settings > Google > Ads).
+
 **Log Data**
 
 I want to inform you that whenever you use my Service, in a case of an error in the app I collect data and information (through third party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing my Service, the time and date of your use of the Service, and other statistics.
@@ -57,7 +63,7 @@ These Services do not address anyone under the age of 13. I do not knowingly col
 
 I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.
 
-This policy is effective as of 2023-01-01
+This policy is effective as of 2026-05-09
 
 **Contact Us**
 
